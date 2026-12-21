@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "fabspc: Statistical process control, metrology flier screening and run-to-run control for semiconductor manufacturing"
+version: 0.1.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/teyutete/fabspc"
+authors:
+  - family-names: Okeowo
+    given-names: Temitayo
+keywords:
+  - statistical process control
+  - semiconductor manufacturing
+  - run-to-run control
+  - atomic layer deposition
+  - metrology
