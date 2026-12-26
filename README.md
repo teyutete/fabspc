@@ -5,6 +5,7 @@
 [![tests](https://github.com/teyutete/fabspc/actions/workflows/ci.yml/badge.svg)](https://github.com/teyutete/fabspc/actions/workflows/ci.yml)
 ![python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25668503.svg)](https://doi.org/10.5281/zenodo.25668503)
 
 `fabspc` is an open-source Python toolkit for the day-to-day statistical work of a fab process engineer: control charts and run rules, process capability, separating metrology fliers from real excursions, and compensating predictable tool drift with run-to-run (R2R) control. It is written for thin-film deposition (ALD, CVD, diffusion furnaces), but the methods apply to any batch or single-wafer process measured run by run.
 
