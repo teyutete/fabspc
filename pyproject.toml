@@ -9,7 +9,7 @@ description = "Statistical process control, metrology flier screening and run-to
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Temitayo Okeowo" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["numpy>=1.22", "scipy>=1.8", "pandas>=1.4", "matplotlib>=3.5"]
 keywords = ["statistical process control", "SPC", "semiconductor", "run-to-run control",
             "ALD", "manufacturing", "quality", "control charts"]
