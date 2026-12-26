@@ -3,7 +3,7 @@
 **Statistical process control, metrology flier screening and run-to-run control for semiconductor manufacturing.**
 
 [![tests](https://github.com/teyutete/fabspc/actions/workflows/ci.yml/badge.svg)](https://github.com/teyutete/fabspc/actions/workflows/ci.yml)
-![python](https://img.shields.io/badge/python-3.9%2B-blue)
+![python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25668503.svg)](https://doi.org/10.5281/zenodo.25668503)
 
